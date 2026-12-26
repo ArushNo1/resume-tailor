@@ -1,0 +1,7 @@
+# Optional, read from beside resume.tex.
+# Every skill you can honestly claim, per skills line. The tailor only ever picks from this list.
+skills_pool:
+  Languages: [Python, Bash, C++, Java, SQL]
+  Security & Tools: [Reverse Engineering, Splunk, MITRE ATT&CK, GDB, Docker, SIEM, Incident Response, Threat Hunting]
+  Web: [React, PostgreSQL, REST APIs, GitHub Actions, CI/CD]
+section_order: [education, experience, projects]

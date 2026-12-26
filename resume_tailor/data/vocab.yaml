@@ -1,0 +1,14 @@
+# Generic vocabulary: terms looked for in postings and resumes. Lists are merged; spellings set display casing.
+# Equivalent spellings belong in synonyms.yaml. Override the whole file with config `vocab`.
+languages: [Python, Java, C, C++, C#, JavaScript, TypeScript, Go, Rust, Ruby, PHP, Kotlin, Scala, R, MATLAB, SQL,
+  Bash, PowerShell, HTML, CSS, GraphQL, Swift, Dart, Julia]
+frameworks: [React, Angular, Vue, Next.js, Node.js, Django, Flask, FastAPI, Spring Boot, .NET, Rails, Express.js,
+  PyTorch, TensorFlow, scikit-learn, pandas, NumPy]
+data: [PostgreSQL, MySQL, SQLite, MongoDB, Redis, Elasticsearch, Kafka, Apache Spark, Airflow, Snowflake, BigQuery]
+cloud_devops: [AWS, Azure, GCP, Docker, Kubernetes, Terraform, Ansible, Linux, Git, GitHub Actions, Jenkins, CI/CD,
+  REST, gRPC, microservices, distributed systems, serverless, observability, monitoring, Prometheus, Grafana]
+security: [cybersecurity, SIEM, Splunk, incident response, threat hunting, vulnerability management,
+  penetration testing, network security, cryptography, OWASP, IAM, Wireshark, Nmap]
+ml: [machine learning, deep learning, NLP, computer vision, LLM, data analysis, data visualization, statistics]
+practice: [unit testing, test automation, debugging, code review, Agile, Scrum, system design, data structures,
+  algorithms, object-oriented programming, API design, documentation, version control]

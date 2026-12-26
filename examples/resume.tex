@@ -1,0 +1,139 @@
+% Example resume for resume_tailor (fake person). Layout based on Jake Gutierrez's resume template (MIT),
+% https://github.com/jakegut/resume. See "Resume format" in the README for the parts the tailor reads.
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Links: \rlink{url-without-https://}{title}. Never write the scheme.
+% Define \printmode before \documentclass to print URLs instead of titles.
+\ifdefined\printmode
+  \newcommand{\rlink}[2]{\href{https://#1}{\underline{\nolinkurl{#1}}}}
+\else
+  \newcommand{\rlink}[2]{\href{https://#1}{\underline{#2}}}
+\fi
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+% {Role / School (bold)}{Dates / Location}{Org / Degree (italic)}{Location / Date}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% {Name | tech}{link(s)}  -- no dates on projects
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small#2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=-2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+% Graduation date. The optional `grad_date` config key replaces it.
+\newcommand{\graddate}{May 2030}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Large \scshape Jane Doe} \\ \vspace{1pt}
+    \small
+    \rlink{linkedin.com/in/example}{LinkedIn} $|$
+    \href{mailto:test@example.com}{\underline{test@example.com}} $|$
+    \rlink{github.com/example}{GitHub}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+    {Example University}{Springfield, IL}
+    {B.S. in Computer Science}{\graddate}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Security Intern}{Jun. 2028 -- Aug. 2028}
+      {Example Corp}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{Reverse-engineered a stripped Linux binary with GDB and Python, recovering 3 hidden keys}
+        \resumeItem{Built a Splunk SIEM dashboard covering 40 hosts and triaged incident response alerts}
+        \resumeItem{Mapped 12 persistence techniques to MITRE ATT\&CK and wrote detection rules in Bash}
+        \resumeItem{Shipped a Postgres-backed REST API in Python serving 100+ users; docs at \rlink{github.com/example/postgres-api}{Postgres API}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+        {\textbf{Code Runner} $|$ \emph{React, Postgres, Docker}}
+        {\rlink{github.com/example/code-runner}{GitHub}}
+        \resumeItemListStart
+          \resumeItem{Built a sandboxed code runner in React and Docker that executes untrusted C++ and Java programs}
+          \resumeItem{Automated deploys with GitHub Actions CI-CD pipelines across 2 environments}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+% SKILLS-BEGIN
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Bash, C++, Java} \\
+     \textbf{Security \& Tools}{: Reverse Engineering, Splunk, MITRE ATT\&CK, GDB, Docker} \\
+     \textbf{Web}{: React, PostgreSQL, REST APIs, GitHub Actions}
+    }}
+ \end{itemize}
+% SKILLS-END
+
+\end{document}
